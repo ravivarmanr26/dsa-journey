@@ -1,0 +1,15 @@
+# LibreOffice temporary files
+.~lock.*#
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
